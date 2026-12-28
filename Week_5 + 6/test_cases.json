@@ -1,0 +1,6 @@
+[
+    {"input" : "Hello", "expected": "HELLO"},
+    {"input" : "World", "expected": "WORLD"},
+    {"input" : "PyTest", "expected": "PYTEST"},
+    {"input" : "123abc", "expected": "123ABC"}
+]
